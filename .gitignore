@@ -1,0 +1,6 @@
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+tmp/
+positives.tsv
+negatives.tsv
