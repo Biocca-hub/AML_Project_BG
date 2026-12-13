@@ -1,0 +1,3 @@
+Model	Accuracy	Precision	Recall	F1	MCC
+All features	0.968 ± 0.002	0.861 ± 0.012	0.836 ± 0.03	0.848 ± 0.011	0.831 ± 0.012
+Selected features	0.968 ± 0.002	0.87 ± 0.017	0.825 ± 0.027	0.847 ± 0.011	0.829 ± 0.012
