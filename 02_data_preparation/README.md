@@ -60,6 +60,8 @@ All the information about the representative sequences was merged by UniProt ID 
 | `Cleavage` | Signal peptide end position (= SP length); 0 for negatives |
 | `TM_Helix_90` | True if a helical transmembrane segment starts within the first 90 residues (negatives only; empty for positives) |
 | `Sequence` | Full amino acid sequence |
+| `Frag_90` | First 90 residues of the sequence (whole sequence if shorter); input for all classifiers |
+| `SP_15` | 15-residue window around the cleavage site (13 residues upstream, 2 downstream); positives only, empty for negatives |
 
 Notes on the data:
 - 326 sequences are shorter than 90 residues (minimum length is 40); for these, the N-terminal 90-residue fragment used in the following steps corresponds to the whole sequence.
