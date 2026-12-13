@@ -5,3 +5,4 @@ tmp/
 positives.tsv
 negatives.tsv
 06_MLP/embeddings/
+__pycache__/

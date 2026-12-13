@@ -1,0 +1,242 @@
+round 1 | raw [128] relu 0.1 | val MCC 0.937 | test MCC 0.956 | best epoch 46
+round 1 | raw [128] relu 0.3 | val MCC 0.933 | test MCC 0.948 | best epoch 18
+round 1 | raw [128] relu 0.5 | val MCC 0.935 | test MCC 0.948 | best epoch 23
+round 1 | raw [128] sigmoid 0.1 | val MCC 0.935 | test MCC 0.934 | best epoch 46
+round 1 | raw [128] sigmoid 0.3 | val MCC 0.935 | test MCC 0.951 | best epoch 75
+round 1 | raw [128] sigmoid 0.5 | val MCC 0.924 | test MCC 0.945 | best epoch 46
+round 1 | raw [256] relu 0.1 | val MCC 0.938 | test MCC 0.959 | best epoch 30
+round 1 | raw [256] relu 0.3 | val MCC 0.938 | test MCC 0.948 | best epoch 16
+round 1 | raw [256] relu 0.5 | val MCC 0.938 | test MCC 0.963 | best epoch 52
+round 1 | raw [256] sigmoid 0.1 | val MCC 0.938 | test MCC 0.950 | best epoch 48
+round 1 | raw [256] sigmoid 0.3 | val MCC 0.938 | test MCC 0.947 | best epoch 56
+round 1 | raw [256] sigmoid 0.5 | val MCC 0.938 | test MCC 0.951 | best epoch 75
+round 1 | raw [256, 64] relu 0.1 | val MCC 0.952 | test MCC 0.949 | best epoch 37
+round 1 | raw [256, 64] relu 0.3 | val MCC 0.941 | test MCC 0.962 | best epoch 37
+round 1 | raw [256, 64] relu 0.5 | val MCC 0.947 | test MCC 0.956 | best epoch 11
+round 1 | raw [256, 64] sigmoid 0.1 | val MCC 0.944 | test MCC 0.949 | best epoch 30
+round 1 | raw [256, 64] sigmoid 0.3 | val MCC 0.941 | test MCC 0.950 | best epoch 38
+round 1 | raw [256, 64] sigmoid 0.5 | val MCC 0.941 | test MCC 0.953 | best epoch 67
+round 1 | raw [512, 128] relu 0.1 | val MCC 0.944 | test MCC 0.950 | best epoch 9
+round 1 | raw [512, 128] relu 0.3 | val MCC 0.949 | test MCC 0.952 | best epoch 55
+round 1 | raw [512, 128] relu 0.5 | val MCC 0.944 | test MCC 0.953 | best epoch 8
+round 1 | raw [512, 128] sigmoid 0.1 | val MCC 0.938 | test MCC 0.944 | best epoch 20
+round 1 | raw [512, 128] sigmoid 0.3 | val MCC 0.941 | test MCC 0.940 | best epoch 23
+round 1 | raw [512, 128] sigmoid 0.5 | val MCC 0.938 | test MCC 0.950 | best epoch 45
+round 1 | normalized [128] relu 0.1 | val MCC 0.947 | test MCC 0.949 | best epoch 25
+round 1 | normalized [128] relu 0.3 | val MCC 0.944 | test MCC 0.965 | best epoch 20
+round 1 | normalized [128] relu 0.5 | val MCC 0.941 | test MCC 0.953 | best epoch 39
+round 1 | normalized [128] sigmoid 0.1 | val MCC 0.941 | test MCC 0.972 | best epoch 20
+round 1 | normalized [128] sigmoid 0.3 | val MCC 0.947 | test MCC 0.972 | best epoch 43
+round 1 | normalized [128] sigmoid 0.5 | val MCC 0.950 | test MCC 0.968 | best epoch 78
+round 1 | normalized [256] relu 0.1 | val MCC 0.938 | test MCC 0.949 | best epoch 16
+round 1 | normalized [256] relu 0.3 | val MCC 0.938 | test MCC 0.959 | best epoch 6
+round 1 | normalized [256] relu 0.5 | val MCC 0.935 | test MCC 0.959 | best epoch 18
+round 1 | normalized [256] sigmoid 0.1 | val MCC 0.944 | test MCC 0.972 | best epoch 18
+round 1 | normalized [256] sigmoid 0.3 | val MCC 0.947 | test MCC 0.969 | best epoch 34
+round 1 | normalized [256] sigmoid 0.5 | val MCC 0.941 | test MCC 0.969 | best epoch 35
+round 1 | normalized [256, 64] relu 0.1 | val MCC 0.941 | test MCC 0.946 | best epoch 31
+round 1 | normalized [256, 64] relu 0.3 | val MCC 0.944 | test MCC 0.971 | best epoch 27
+round 1 | normalized [256, 64] relu 0.5 | val MCC 0.937 | test MCC 0.968 | best epoch 11
+round 1 | normalized [256, 64] sigmoid 0.1 | val MCC 0.941 | test MCC 0.956 | best epoch 21
+round 1 | normalized [256, 64] sigmoid 0.3 | val MCC 0.941 | test MCC 0.962 | best epoch 38
+round 1 | normalized [256, 64] sigmoid 0.5 | val MCC 0.944 | test MCC 0.959 | best epoch 26
+round 1 | normalized [512, 128] relu 0.1 | val MCC 0.932 | test MCC 0.947 | best epoch 7
+round 1 | normalized [512, 128] relu 0.3 | val MCC 0.944 | test MCC 0.958 | best epoch 34
+round 1 | normalized [512, 128] relu 0.5 | val MCC 0.944 | test MCC 0.945 | best epoch 58
+round 1 | normalized [512, 128] sigmoid 0.1 | val MCC 0.935 | test MCC 0.963 | best epoch 12
+round 1 | normalized [512, 128] sigmoid 0.3 | val MCC 0.943 | test MCC 0.956 | best epoch 16
+round 1 | normalized [512, 128] sigmoid 0.5 | val MCC 0.941 | test MCC 0.962 | best epoch 64
+round 2 | raw [128] relu 0.1 | val MCC 0.954 | test MCC 0.950 | best epoch 26
+round 2 | raw [128] relu 0.3 | val MCC 0.956 | test MCC 0.952 | best epoch 33
+round 2 | raw [128] relu 0.5 | val MCC 0.953 | test MCC 0.949 | best epoch 33
+round 2 | raw [128] sigmoid 0.1 | val MCC 0.946 | test MCC 0.938 | best epoch 38
+round 2 | raw [128] sigmoid 0.3 | val MCC 0.938 | test MCC 0.918 | best epoch 27
+round 2 | raw [128] sigmoid 0.5 | val MCC 0.938 | test MCC 0.921 | best epoch 38
+round 2 | raw [256] relu 0.1 | val MCC 0.957 | test MCC 0.943 | best epoch 13
+round 2 | raw [256] relu 0.3 | val MCC 0.957 | test MCC 0.946 | best epoch 25
+round 2 | raw [256] relu 0.5 | val MCC 0.960 | test MCC 0.946 | best epoch 23
+round 2 | raw [256] sigmoid 0.1 | val MCC 0.954 | test MCC 0.947 | best epoch 64
+round 2 | raw [256] sigmoid 0.3 | val MCC 0.951 | test MCC 0.944 | best epoch 47
+round 2 | raw [256] sigmoid 0.5 | val MCC 0.954 | test MCC 0.944 | best epoch 64
+round 2 | raw [256, 64] relu 0.1 | val MCC 0.956 | test MCC 0.958 | best epoch 12
+round 2 | raw [256, 64] relu 0.3 | val MCC 0.960 | test MCC 0.950 | best epoch 12
+round 2 | raw [256, 64] relu 0.5 | val MCC 0.953 | test MCC 0.946 | best epoch 19
+round 2 | raw [256, 64] sigmoid 0.1 | val MCC 0.954 | test MCC 0.947 | best epoch 35
+round 2 | raw [256, 64] sigmoid 0.3 | val MCC 0.957 | test MCC 0.947 | best epoch 33
+round 2 | raw [256, 64] sigmoid 0.5 | val MCC 0.954 | test MCC 0.944 | best epoch 50
+round 2 | raw [512, 128] relu 0.1 | val MCC 0.959 | test MCC 0.940 | best epoch 7
+round 2 | raw [512, 128] relu 0.3 | val MCC 0.962 | test MCC 0.948 | best epoch 35
+round 2 | raw [512, 128] relu 0.5 | val MCC 0.972 | test MCC 0.946 | best epoch 74
+round 2 | raw [512, 128] sigmoid 0.1 | val MCC 0.960 | test MCC 0.946 | best epoch 26
+round 2 | raw [512, 128] sigmoid 0.3 | val MCC 0.954 | test MCC 0.944 | best epoch 28
+round 2 | raw [512, 128] sigmoid 0.5 | val MCC 0.960 | test MCC 0.953 | best epoch 75
+round 2 | normalized [128] relu 0.1 | val MCC 0.969 | test MCC 0.958 | best epoch 17
+round 2 | normalized [128] relu 0.3 | val MCC 0.962 | test MCC 0.950 | best epoch 16
+round 2 | normalized [128] relu 0.5 | val MCC 0.969 | test MCC 0.947 | best epoch 28
+round 2 | normalized [128] sigmoid 0.1 | val MCC 0.972 | test MCC 0.955 | best epoch 15
+round 2 | normalized [128] sigmoid 0.3 | val MCC 0.969 | test MCC 0.956 | best epoch 16
+round 2 | normalized [128] sigmoid 0.5 | val MCC 0.969 | test MCC 0.956 | best epoch 13
+round 2 | normalized [256] relu 0.1 | val MCC 0.962 | test MCC 0.943 | best epoch 14
+round 2 | normalized [256] relu 0.3 | val MCC 0.966 | test MCC 0.955 | best epoch 16
+round 2 | normalized [256] relu 0.5 | val MCC 0.963 | test MCC 0.950 | best epoch 16
+round 2 | normalized [256] sigmoid 0.1 | val MCC 0.969 | test MCC 0.956 | best epoch 24
+round 2 | normalized [256] sigmoid 0.3 | val MCC 0.966 | test MCC 0.944 | best epoch 11
+round 2 | normalized [256] sigmoid 0.5 | val MCC 0.966 | test MCC 0.962 | best epoch 12
+round 2 | normalized [256, 64] relu 0.1 | val MCC 0.963 | test MCC 0.958 | best epoch 9
+round 2 | normalized [256, 64] relu 0.3 | val MCC 0.962 | test MCC 0.942 | best epoch 12
+round 2 | normalized [256, 64] relu 0.5 | val MCC 0.975 | test MCC 0.958 | best epoch 48
+round 2 | normalized [256, 64] sigmoid 0.1 | val MCC 0.965 | test MCC 0.945 | best epoch 12
+round 2 | normalized [256, 64] sigmoid 0.3 | val MCC 0.968 | test MCC 0.952 | best epoch 12
+round 2 | normalized [256, 64] sigmoid 0.5 | val MCC 0.969 | test MCC 0.955 | best epoch 8
+round 2 | normalized [512, 128] relu 0.1 | val MCC 0.969 | test MCC 0.946 | best epoch 18
+round 2 | normalized [512, 128] relu 0.3 | val MCC 0.968 | test MCC 0.952 | best epoch 25
+round 2 | normalized [512, 128] relu 0.5 | val MCC 0.962 | test MCC 0.968 | best epoch 26
+round 2 | normalized [512, 128] sigmoid 0.1 | val MCC 0.966 | test MCC 0.949 | best epoch 10
+round 2 | normalized [512, 128] sigmoid 0.3 | val MCC 0.963 | test MCC 0.959 | best epoch 12
+round 2 | normalized [512, 128] sigmoid 0.5 | val MCC 0.968 | test MCC 0.952 | best epoch 27
+round 3 | raw [128] relu 0.1 | val MCC 0.950 | test MCC 0.947 | best epoch 85
+round 3 | raw [128] relu 0.3 | val MCC 0.943 | test MCC 0.947 | best epoch 51
+round 3 | raw [128] relu 0.5 | val MCC 0.935 | test MCC 0.922 | best epoch 15
+round 3 | raw [128] sigmoid 0.1 | val MCC 0.932 | test MCC 0.918 | best epoch 37
+round 3 | raw [128] sigmoid 0.3 | val MCC 0.932 | test MCC 0.918 | best epoch 46
+round 3 | raw [128] sigmoid 0.5 | val MCC 0.932 | test MCC 0.913 | best epoch 58
+round 3 | raw [256] relu 0.1 | val MCC 0.950 | test MCC 0.938 | best epoch 37
+round 3 | raw [256] relu 0.3 | val MCC 0.943 | test MCC 0.947 | best epoch 36
+round 3 | raw [256] relu 0.5 | val MCC 0.948 | test MCC 0.956 | best epoch 52
+round 3 | raw [256] sigmoid 0.1 | val MCC 0.932 | test MCC 0.915 | best epoch 29
+round 3 | raw [256] sigmoid 0.3 | val MCC 0.940 | test MCC 0.956 | best epoch 78
+round 3 | raw [256] sigmoid 0.5 | val MCC 0.938 | test MCC 0.915 | best epoch 55
+round 3 | raw [256, 64] relu 0.1 | val MCC 0.952 | test MCC 0.946 | best epoch 47
+round 3 | raw [256, 64] relu 0.3 | val MCC 0.958 | test MCC 0.956 | best epoch 49
+round 3 | raw [256, 64] relu 0.5 | val MCC 0.959 | test MCC 0.959 | best epoch 85
+round 3 | raw [256, 64] sigmoid 0.1 | val MCC 0.949 | test MCC 0.955 | best epoch 32
+round 3 | raw [256, 64] sigmoid 0.3 | val MCC 0.949 | test MCC 0.949 | best epoch 32
+round 3 | raw [256, 64] sigmoid 0.5 | val MCC 0.937 | test MCC 0.926 | best epoch 28
+round 3 | raw [512, 128] relu 0.1 | val MCC 0.953 | test MCC 0.955 | best epoch 47
+round 3 | raw [512, 128] relu 0.3 | val MCC 0.962 | test MCC 0.940 | best epoch 73
+round 3 | raw [512, 128] relu 0.5 | val MCC 0.953 | test MCC 0.956 | best epoch 37
+round 3 | raw [512, 128] sigmoid 0.1 | val MCC 0.949 | test MCC 0.952 | best epoch 19
+round 3 | raw [512, 128] sigmoid 0.3 | val MCC 0.949 | test MCC 0.949 | best epoch 34
+round 3 | raw [512, 128] sigmoid 0.5 | val MCC 0.949 | test MCC 0.955 | best epoch 34
+round 3 | normalized [128] relu 0.1 | val MCC 0.955 | test MCC 0.955 | best epoch 21
+round 3 | normalized [128] relu 0.3 | val MCC 0.959 | test MCC 0.959 | best epoch 16
+round 3 | normalized [128] relu 0.5 | val MCC 0.962 | test MCC 0.956 | best epoch 37
+round 3 | normalized [128] sigmoid 0.1 | val MCC 0.956 | test MCC 0.953 | best epoch 5
+round 3 | normalized [128] sigmoid 0.3 | val MCC 0.962 | test MCC 0.956 | best epoch 16
+round 3 | normalized [128] sigmoid 0.5 | val MCC 0.962 | test MCC 0.950 | best epoch 8
+round 3 | normalized [256] relu 0.1 | val MCC 0.956 | test MCC 0.959 | best epoch 8
+round 3 | normalized [256] relu 0.3 | val MCC 0.961 | test MCC 0.955 | best epoch 22
+round 3 | normalized [256] relu 0.5 | val MCC 0.959 | test MCC 0.956 | best epoch 12
+round 3 | normalized [256] sigmoid 0.1 | val MCC 0.962 | test MCC 0.959 | best epoch 10
+round 3 | normalized [256] sigmoid 0.3 | val MCC 0.962 | test MCC 0.956 | best epoch 13
+round 3 | normalized [256] sigmoid 0.5 | val MCC 0.968 | test MCC 0.953 | best epoch 30
+round 3 | normalized [256, 64] relu 0.1 | val MCC 0.958 | test MCC 0.952 | best epoch 23
+round 3 | normalized [256, 64] relu 0.3 | val MCC 0.959 | test MCC 0.949 | best epoch 11
+round 3 | normalized [256, 64] relu 0.5 | val MCC 0.958 | test MCC 0.952 | best epoch 36
+round 3 | normalized [256, 64] sigmoid 0.1 | val MCC 0.965 | test MCC 0.953 | best epoch 12
+round 3 | normalized [256, 64] sigmoid 0.3 | val MCC 0.962 | test MCC 0.959 | best epoch 28
+round 3 | normalized [256, 64] sigmoid 0.5 | val MCC 0.959 | test MCC 0.950 | best epoch 22
+round 3 | normalized [512, 128] relu 0.1 | val MCC 0.962 | test MCC 0.952 | best epoch 16
+round 3 | normalized [512, 128] relu 0.3 | val MCC 0.958 | test MCC 0.959 | best epoch 29
+round 3 | normalized [512, 128] relu 0.5 | val MCC 0.965 | test MCC 0.952 | best epoch 17
+round 3 | normalized [512, 128] sigmoid 0.1 | val MCC 0.955 | test MCC 0.952 | best epoch 3
+round 3 | normalized [512, 128] sigmoid 0.3 | val MCC 0.955 | test MCC 0.955 | best epoch 25
+round 3 | normalized [512, 128] sigmoid 0.5 | val MCC 0.956 | test MCC 0.959 | best epoch 22
+round 4 | raw [128] relu 0.1 | val MCC 0.962 | test MCC 0.954 | best epoch 20
+round 4 | raw [128] relu 0.3 | val MCC 0.968 | test MCC 0.963 | best epoch 38
+round 4 | raw [128] relu 0.5 | val MCC 0.968 | test MCC 0.957 | best epoch 38
+round 4 | raw [128] sigmoid 0.1 | val MCC 0.968 | test MCC 0.960 | best epoch 68
+round 4 | raw [128] sigmoid 0.3 | val MCC 0.971 | test MCC 0.954 | best epoch 106
+round 4 | raw [128] sigmoid 0.5 | val MCC 0.962 | test MCC 0.954 | best epoch 102
+round 4 | raw [256] relu 0.1 | val MCC 0.962 | test MCC 0.948 | best epoch 23
+round 4 | raw [256] relu 0.3 | val MCC 0.968 | test MCC 0.965 | best epoch 56
+round 4 | raw [256] relu 0.5 | val MCC 0.971 | test MCC 0.954 | best epoch 28
+round 4 | raw [256] sigmoid 0.1 | val MCC 0.968 | test MCC 0.963 | best epoch 56
+round 4 | raw [256] sigmoid 0.3 | val MCC 0.968 | test MCC 0.960 | best epoch 56
+round 4 | raw [256] sigmoid 0.5 | val MCC 0.953 | test MCC 0.960 | best epoch 56
+round 4 | raw [256, 64] relu 0.1 | val MCC 0.968 | test MCC 0.959 | best epoch 21
+round 4 | raw [256, 64] relu 0.3 | val MCC 0.971 | test MCC 0.965 | best epoch 20
+round 4 | raw [256, 64] relu 0.5 | val MCC 0.968 | test MCC 0.954 | best epoch 21
+round 4 | raw [256, 64] sigmoid 0.1 | val MCC 0.968 | test MCC 0.962 | best epoch 28
+round 4 | raw [256, 64] sigmoid 0.3 | val MCC 0.968 | test MCC 0.963 | best epoch 57
+round 4 | raw [256, 64] sigmoid 0.5 | val MCC 0.959 | test MCC 0.960 | best epoch 52
+round 4 | raw [512, 128] relu 0.1 | val MCC 0.971 | test MCC 0.968 | best epoch 53
+round 4 | raw [512, 128] relu 0.3 | val MCC 0.968 | test MCC 0.968 | best epoch 24
+round 4 | raw [512, 128] relu 0.5 | val MCC 0.971 | test MCC 0.959 | best epoch 29
+round 4 | raw [512, 128] sigmoid 0.1 | val MCC 0.968 | test MCC 0.963 | best epoch 28
+round 4 | raw [512, 128] sigmoid 0.3 | val MCC 0.968 | test MCC 0.963 | best epoch 34
+round 4 | raw [512, 128] sigmoid 0.5 | val MCC 0.968 | test MCC 0.963 | best epoch 49
+round 4 | normalized [128] relu 0.1 | val MCC 0.974 | test MCC 0.953 | best epoch 13
+round 4 | normalized [128] relu 0.3 | val MCC 0.974 | test MCC 0.959 | best epoch 26
+round 4 | normalized [128] relu 0.5 | val MCC 0.978 | test MCC 0.950 | best epoch 40
+round 4 | normalized [128] sigmoid 0.1 | val MCC 0.971 | test MCC 0.960 | best epoch 15
+round 4 | normalized [128] sigmoid 0.3 | val MCC 0.971 | test MCC 0.959 | best epoch 44
+round 4 | normalized [128] sigmoid 0.5 | val MCC 0.981 | test MCC 0.963 | best epoch 71
+round 4 | normalized [256] relu 0.1 | val MCC 0.971 | test MCC 0.946 | best epoch 37
+round 4 | normalized [256] relu 0.3 | val MCC 0.971 | test MCC 0.956 | best epoch 4
+round 4 | normalized [256] relu 0.5 | val MCC 0.971 | test MCC 0.953 | best epoch 30
+round 4 | normalized [256] sigmoid 0.1 | val MCC 0.972 | test MCC 0.948 | best epoch 10
+round 4 | normalized [256] sigmoid 0.3 | val MCC 0.975 | test MCC 0.953 | best epoch 38
+round 4 | normalized [256] sigmoid 0.5 | val MCC 0.978 | test MCC 0.960 | best epoch 45
+round 4 | normalized [256, 64] relu 0.1 | val MCC 0.965 | test MCC 0.962 | best epoch 16
+round 4 | normalized [256, 64] relu 0.3 | val MCC 0.978 | test MCC 0.959 | best epoch 78
+round 4 | normalized [256, 64] relu 0.5 | val MCC 0.971 | test MCC 0.963 | best epoch 32
+round 4 | normalized [256, 64] sigmoid 0.1 | val MCC 0.971 | test MCC 0.956 | best epoch 27
+round 4 | normalized [256, 64] sigmoid 0.3 | val MCC 0.974 | test MCC 0.959 | best epoch 42
+round 4 | normalized [256, 64] sigmoid 0.5 | val MCC 0.975 | test MCC 0.960 | best epoch 27
+round 4 | normalized [512, 128] relu 0.1 | val MCC 0.968 | test MCC 0.962 | best epoch 14
+round 4 | normalized [512, 128] relu 0.3 | val MCC 0.971 | test MCC 0.969 | best epoch 14
+round 4 | normalized [512, 128] relu 0.5 | val MCC 0.978 | test MCC 0.948 | best epoch 34
+round 4 | normalized [512, 128] sigmoid 0.1 | val MCC 0.975 | test MCC 0.963 | best epoch 65
+round 4 | normalized [512, 128] sigmoid 0.3 | val MCC 0.968 | test MCC 0.956 | best epoch 14
+round 4 | normalized [512, 128] sigmoid 0.5 | val MCC 0.978 | test MCC 0.960 | best epoch 48
+round 5 | raw [128] relu 0.1 | val MCC 0.960 | test MCC 0.932 | best epoch 15
+round 5 | raw [128] relu 0.3 | val MCC 0.960 | test MCC 0.935 | best epoch 25
+round 5 | raw [128] relu 0.5 | val MCC 0.960 | test MCC 0.935 | best epoch 25
+round 5 | raw [128] sigmoid 0.1 | val MCC 0.957 | test MCC 0.913 | best epoch 30
+round 5 | raw [128] sigmoid 0.3 | val MCC 0.957 | test MCC 0.918 | best epoch 40
+round 5 | raw [128] sigmoid 0.5 | val MCC 0.954 | test MCC 0.910 | best epoch 50
+round 5 | raw [256] relu 0.1 | val MCC 0.960 | test MCC 0.926 | best epoch 12
+round 5 | raw [256] relu 0.3 | val MCC 0.963 | test MCC 0.929 | best epoch 16
+round 5 | raw [256] relu 0.5 | val MCC 0.960 | test MCC 0.932 | best epoch 16
+round 5 | raw [256] sigmoid 0.1 | val MCC 0.960 | test MCC 0.932 | best epoch 49
+round 5 | raw [256] sigmoid 0.3 | val MCC 0.957 | test MCC 0.918 | best epoch 31
+round 5 | raw [256] sigmoid 0.5 | val MCC 0.957 | test MCC 0.915 | best epoch 36
+round 5 | raw [256, 64] relu 0.1 | val MCC 0.960 | test MCC 0.929 | best epoch 3
+round 5 | raw [256, 64] relu 0.3 | val MCC 0.962 | test MCC 0.941 | best epoch 31
+round 5 | raw [256, 64] relu 0.5 | val MCC 0.960 | test MCC 0.926 | best epoch 8
+round 5 | raw [256, 64] sigmoid 0.1 | val MCC 0.963 | test MCC 0.935 | best epoch 20
+round 5 | raw [256, 64] sigmoid 0.3 | val MCC 0.963 | test MCC 0.941 | best epoch 31
+round 5 | raw [256, 64] sigmoid 0.5 | val MCC 0.960 | test MCC 0.935 | best epoch 39
+round 5 | raw [512, 128] relu 0.1 | val MCC 0.960 | test MCC 0.935 | best epoch 4
+round 5 | raw [512, 128] relu 0.3 | val MCC 0.959 | test MCC 0.929 | best epoch 6
+round 5 | raw [512, 128] relu 0.5 | val MCC 0.963 | test MCC 0.932 | best epoch 9
+round 5 | raw [512, 128] sigmoid 0.1 | val MCC 0.969 | test MCC 0.941 | best epoch 26
+round 5 | raw [512, 128] sigmoid 0.3 | val MCC 0.962 | test MCC 0.931 | best epoch 11
+round 5 | raw [512, 128] sigmoid 0.5 | val MCC 0.963 | test MCC 0.926 | best epoch 38
+round 5 | normalized [128] relu 0.1 | val MCC 0.962 | test MCC 0.929 | best epoch 8
+round 5 | normalized [128] relu 0.3 | val MCC 0.965 | test MCC 0.934 | best epoch 16
+round 5 | normalized [128] relu 0.5 | val MCC 0.971 | test MCC 0.932 | best epoch 17
+round 5 | normalized [128] sigmoid 0.1 | val MCC 0.963 | test MCC 0.935 | best epoch 12
+round 5 | normalized [128] sigmoid 0.3 | val MCC 0.962 | test MCC 0.944 | best epoch 23
+round 5 | normalized [128] sigmoid 0.5 | val MCC 0.969 | test MCC 0.941 | best epoch 48
+round 5 | normalized [256] relu 0.1 | val MCC 0.969 | test MCC 0.931 | best epoch 26
+round 5 | normalized [256] relu 0.3 | val MCC 0.968 | test MCC 0.926 | best epoch 30
+round 5 | normalized [256] relu 0.5 | val MCC 0.969 | test MCC 0.929 | best epoch 37
+round 5 | normalized [256] sigmoid 0.1 | val MCC 0.966 | test MCC 0.935 | best epoch 11
+round 5 | normalized [256] sigmoid 0.3 | val MCC 0.966 | test MCC 0.938 | best epoch 16
+round 5 | normalized [256] sigmoid 0.5 | val MCC 0.966 | test MCC 0.941 | best epoch 31
+round 5 | normalized [256, 64] relu 0.1 | val MCC 0.959 | test MCC 0.928 | best epoch 11
+round 5 | normalized [256, 64] relu 0.3 | val MCC 0.962 | test MCC 0.928 | best epoch 27
+round 5 | normalized [256, 64] relu 0.5 | val MCC 0.962 | test MCC 0.932 | best epoch 30
+round 5 | normalized [256, 64] sigmoid 0.1 | val MCC 0.959 | test MCC 0.941 | best epoch 22
+round 5 | normalized [256, 64] sigmoid 0.3 | val MCC 0.962 | test MCC 0.926 | best epoch 35
+round 5 | normalized [256, 64] sigmoid 0.5 | val MCC 0.962 | test MCC 0.938 | best epoch 27
+round 5 | normalized [512, 128] relu 0.1 | val MCC 0.959 | test MCC 0.925 | best epoch 15
+round 5 | normalized [512, 128] relu 0.3 | val MCC 0.963 | test MCC 0.929 | best epoch 31
+round 5 | normalized [512, 128] relu 0.5 | val MCC 0.968 | test MCC 0.925 | best epoch 20
+round 5 | normalized [512, 128] sigmoid 0.1 | val MCC 0.965 | test MCC 0.932 | best epoch 19
+round 5 | normalized [512, 128] sigmoid 0.3 | val MCC 0.966 | test MCC 0.929 | best epoch 28
+round 5 | normalized [512, 128] sigmoid 0.5 | val MCC 0.965 | test MCC 0.932 | best epoch 25
+Selected configuration: normalized [128] sigmoid 0.5 (mean val MCC 0.966, mean test MCC 0.955)
+Benchmark MCC: 0.960 ± 0.004 (3 seeds); ensemble 0.960
