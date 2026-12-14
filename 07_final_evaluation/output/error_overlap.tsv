@@ -1,0 +1,8 @@
+	False negatives	False positives
+VH	42	65
+SVM	18	20
+VH + SVM	9	7
+VH + SVM + MLP	4	0
+VH + MLP	2	3
+MLP	0	4
+SVM + MLP	0	3
